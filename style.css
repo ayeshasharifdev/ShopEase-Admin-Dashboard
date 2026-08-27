@@ -1,0 +1,140 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fa;
+}
+
+main {
+    background-color: #f5f6fa;
+    min-height: 100vh;
+}
+aside {
+    min-height: 100vh;
+}
+
+aside h2 {
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+aside .nav-link {
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+aside .nav-link:hover {
+    background-color: #343a40;
+    padding-left: 20px;
+}
+.navbar {
+    border: 1px solid #e9ecef;
+}
+
+.navbar-brand {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.navbar .form-control {
+    width: 250px;
+}
+
+.navbar .btn {
+    width: 45px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.card {
+    border-radius: 12px;
+}
+
+.card h3 {
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+.card h5 {
+    font-size: 20px;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    transition: 0.3s ease;
+}
+/* ============================= */
+/* Responsive Design */
+/* ============================= */
+
+@media (max-width: 767px) {
+
+    /* Sidebar */
+    aside {
+        min-height: auto !important;
+        width: 100%;
+    }
+
+    aside h2 {
+        font-size: 24px;
+    }
+
+    aside .nav-link {
+        padding: 10px 15px;
+        margin-bottom: 4px;
+    }
+
+    /* Main Content */
+    main {
+        width: 100%;
+        padding: 15px !important;
+    }
+
+    /* Top Navbar */
+    .navbar .container-fluid {
+        flex-direction: column;
+        align-items: stretch !important;
+        gap: 15px;
+    }
+
+    .navbar-brand {
+        font-size: 22px;
+    }
+
+    .navbar .d-flex {
+        flex-wrap: wrap;
+        gap: 10px !important;
+    }
+
+    .navbar .form-control {
+        width: 100%;
+    }
+
+    .navbar .btn {
+        width: 45px;
+        flex-shrink: 0;
+    }
+
+    /* Statistics Cards */
+    .card {
+        margin-bottom: 5px;
+    }
+
+    /* Sales Chart */
+    #salesChart {
+        width: 100% !important;
+        height: 280px !important;
+    }
+
+    /* Tables */
+    .table-responsive {
+        overflow-x: auto;
+    }
+
+    /* Footer */
+    footer {
+        font-size: 14px;
+    }
+}
